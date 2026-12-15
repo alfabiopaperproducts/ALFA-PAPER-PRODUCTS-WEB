@@ -2,7 +2,7 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 import { MapPin, Phone, Mail, ArrowUpRight } from 'lucide-react';
 import { productCategories } from '../../data/products';
-import logoImg from '../../assets/logo.png';
+import logoImg from '../../assets/logo.webp';
 
 export const Footer: React.FC = () => {
   return (

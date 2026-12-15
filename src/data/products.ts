@@ -1,18 +1,18 @@
 import { Product, ProductCategory } from '../types/product';
 
 // Direct asset imports so Vite bundles and resolves them with 100% reliability
-import plateImg from '../assets/products/paper-plates.jpg';
-import cupImg from '../assets/products/paper-cups.jpg';
-import trayImg from '../assets/products/paper-trays.jpg';
-import burgerImg from '../assets/products/burger-boxes.jpg';
-import bakeryImg from '../assets/products/bakery-boxes.jpg';
-import cakeBox1 from '../assets/products/Cake box 1.jpeg';
-import cakeBox2 from '../assets/products/Cake box 2.jpeg';
-import cakeBox3 from '../assets/products/Cake box 3.jpeg';
-import cakeBox4 from '../assets/products/Cake box 4.jpeg';
-import foodImg from '../assets/products/food-packaging.jpg';
-import customImg from '../assets/products/custom-paper-products.jpg';
-import heroImg from '../assets/hero-sustainable-paper.jpg';
+import plateImg from '../assets/products/paper-plates.webp';
+import cupImg from '../assets/products/paper-cups.webp';
+import trayImg from '../assets/products/paper-trays.webp';
+import burgerImg from '../assets/products/burger-boxes.webp';
+import bakeryImg from '../assets/products/bakery-boxes.webp';
+import cakeBox1 from '../assets/products/cake-box-1.webp';
+import cakeBox2 from '../assets/products/cake-box-2.webp';
+import cakeBox3 from '../assets/products/cake-box-3.webp';
+import cakeBox4 from '../assets/products/cake-box-4.webp';
+import foodImg from '../assets/products/food-packaging.webp';
+import customImg from '../assets/products/custom-paper-products.webp';
+import heroImg from '../assets/hero-sustainable-paper.webp';
 
 export const productCategories: ProductCategory[] = [
   {

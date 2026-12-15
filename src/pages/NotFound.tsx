@@ -9,6 +9,7 @@ export const NotFound: React.FC = () => {
       <SeoHead
         title="404 Page Not Found | ALFA PAPER PRODUCTS"
         description="The page you requested could not be found."
+        noIndex
       />
       <div className="max-w-md mx-auto px-4 text-center space-y-6">
         <div className="inline-flex items-center justify-center w-16 h-16 rounded-2xl bg-brand-50 text-brand-600 font-extrabold text-2xl border border-brand-200">

@@ -72,6 +72,8 @@ export const ProductDetail: React.FC<ProductDetailProps> = ({ onOpenQuoteModal }
         title={product.seo_title || `${product.name} | ALFA PAPER PRODUCTS`}
         description={product.seo_description || product.short_description}
         canonicalUrl={`https://alfabiopaper.com/products/${product.slug}`}
+        ogImage={product.image_url}
+        type="product"
         schema={generateProductSchema(product)}
       />
 

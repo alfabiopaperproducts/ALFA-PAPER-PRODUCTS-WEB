@@ -21,7 +21,7 @@ export const ProductCard: React.FC<ProductCardProps> = ({ product, onQuickQuote 
             className="w-full h-full object-contain transition-transform duration-500 group-hover:scale-105"
             onError={(e) => {
               // Fallback placeholder
-              e.currentTarget.src = '/assets/hero-sustainable-paper.jpg';
+              e.currentTarget.src = '/Assets/hero-sustainable-paper.jpg';
             }}
           />
         </div>

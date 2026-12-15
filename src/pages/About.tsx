@@ -5,7 +5,7 @@ import { Button } from '../components/common/Button';
 import { SectionHeading } from '../components/common/SectionHeading';
 import { Breadcrumbs } from '../components/common/Breadcrumbs';
 import { useGsapReveal } from '../hooks/useGsapReveal';
-import heroImg from '../assets/hero-sustainable-paper.jpg';
+import heroImg from '../assets/hero-sustainable-paper.webp';
 
 interface AboutProps {
   onOpenQuoteModal: () => void;
