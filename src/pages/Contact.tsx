@@ -11,7 +11,7 @@ export const Contact: React.FC = () => {
       <SeoHead
         title="Contact ALFA PAPER PRODUCTS | Paper Products Manufacturer in Tirur, Kerala"
         description="Get in touch with ALFA PAPER PRODUCTS for paper plates, cups, trays, and customized packaging. Located at Vailathur, Athanikkal, Tirur, Kerala. Phone: +91 494 2586155."
-        canonicalUrl="https://alfapaperproducts.com/contact"
+        canonicalUrl="https://alfabiopaper.com/contact"
         schema={generateOrganizationSchema()}
       />
 

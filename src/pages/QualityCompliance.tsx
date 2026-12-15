@@ -25,7 +25,7 @@ export const QualityCompliance: React.FC<QualityProps> = ({ onOpenQuoteModal }) 
       <SeoHead
         title="CPCB Approved & Compostability Tested Paper Products | ALFA"
         description="Learn about ALFA PAPER PRODUCTS quality and regulatory compliance: CIPET compostability report, CPCB certificate, EPR registration, and food-grade standards."
-        canonicalUrl="https://alfapaperproducts.com/quality"
+        canonicalUrl="https://alfabiopaper.com/quality"
       />
 
       {/* Breadcrumbs */}

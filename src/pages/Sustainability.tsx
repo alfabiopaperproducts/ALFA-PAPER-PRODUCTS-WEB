@@ -18,7 +18,7 @@ export const Sustainability: React.FC<SustainabilityProps> = ({ onOpenQuoteModal
       <SeoHead
         title="Biodegradable & Compostable Paper Products | ALFA PAPER PRODUCTS"
         description="Learn about our environmental commitment: CIPET tested compostability, biodegradable food packaging, and 100% plastic-free alternatives to single-use plastics."
-        canonicalUrl="https://alfapaperproducts.com/sustainability"
+        canonicalUrl="https://alfabiopaper.com/sustainability"
       />
 
       {/* Breadcrumbs */}

@@ -20,7 +20,7 @@ export const About: React.FC<AboutProps> = ({ onOpenQuoteModal }) => {
       <SeoHead
         title="About ALFA PAPER PRODUCTS | Sustainable Paper Packaging Manufacturer"
         description="Learn about ALFA PAPER PRODUCTS in Tirur, Kerala. Premier manufacturers of food-grade, biodegradable, compostable and plastic-free paper packaging for retail and food service."
-        canonicalUrl="https://alfapaperproducts.com/about"
+        canonicalUrl="https://alfabiopaper.com/about"
       />
 
       {/* Breadcrumbs */}

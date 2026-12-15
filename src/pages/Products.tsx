@@ -19,7 +19,7 @@ export const Products: React.FC<ProductsProps> = ({ onOpenQuoteModal }) => {
       <SeoHead
         title="Eco-Friendly Paper Products | Plates, Cups, Trays & Food Packaging | ALFA"
         description="Explore ALFA PAPER PRODUCTS range of biodegradable, compostable, food-grade paper plates, cups, trays, burger boxes, bakery packaging, and custom paper solutions."
-        canonicalUrl="https://alfapaperproducts.com/products"
+        canonicalUrl="https://alfabiopaper.com/products"
       />
 
       {/* Breadcrumbs */}

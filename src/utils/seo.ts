@@ -14,9 +14,9 @@ export function generateOrganizationSchema() {
     name: 'ALFA PAPER PRODUCTS',
     foundingDate: '1985',
     description: 'Eco-friendly and sustainable paper products manufacturer in Kerala, India. Manufacturers of biodegradable, compostable and plastic-free paper plates, cups, trays, and food packaging.',
-    url: 'https://alfapaperproducts.com',
-    logo: 'https://alfapaperproducts.com/assets/logo.png',
-    image: 'https://alfapaperproducts.com/assets/logo.png',
+    url: 'https://alfabiopaper.com',
+    logo: 'https://alfabiopaper.com/assets/logo.png',
+    image: 'https://alfabiopaper.com/assets/logo.png',
     telephone: ['+914942586155', '+919895667040'],
     email: 'alfabiopaperproducts@gmail.com',
     address: {

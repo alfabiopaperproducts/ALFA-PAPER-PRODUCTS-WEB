@@ -53,7 +53,7 @@ export const CustomSolutions: React.FC<CustomSolutionsProps> = ({ onOpenQuoteMod
       <SeoHead
         title="Custom Paper Product Manufacturer in Kerala | ALFA PAPER PRODUCTS"
         description="Bespoke paper packaging engineered to your exact dimensions, GSM, and food-service application. Decades of manufacturing expertise in Tirur, Kerala."
-        canonicalUrl="https://alfapaperproducts.com/custom-solutions"
+        canonicalUrl="https://alfabiopaper.com/custom-solutions"
       />
 
       {/* Breadcrumbs */}

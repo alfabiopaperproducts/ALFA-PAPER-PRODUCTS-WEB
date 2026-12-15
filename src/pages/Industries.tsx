@@ -30,7 +30,7 @@ export const Industries: React.FC<IndustriesProps> = ({ onOpenQuoteModal }) => {
       <SeoHead
         title="Paper Solutions for Multiple Industries | ALFA PAPER PRODUCTS"
         description="Reliable food-grade, plastic-free paper tableware for restaurants, bakeries, catering, hotels, takeaway, events, institutional kitchens, and distributors."
-        canonicalUrl="https://alfapaperproducts.com/industries"
+        canonicalUrl="https://alfabiopaper.com/industries"
       />
 
       {/* Breadcrumbs */}

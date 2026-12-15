@@ -71,7 +71,7 @@ export const ProductDetail: React.FC<ProductDetailProps> = ({ onOpenQuoteModal }
       <SeoHead
         title={product.seo_title || `${product.name} | ALFA PAPER PRODUCTS`}
         description={product.seo_description || product.short_description}
-        canonicalUrl={`https://alfapaperproducts.com/products/${product.slug}`}
+        canonicalUrl={`https://alfabiopaper.com/products/${product.slug}`}
         schema={generateProductSchema(product)}
       />
 

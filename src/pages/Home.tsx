@@ -92,6 +92,7 @@ export const Home: React.FC<HomeProps> = ({ onOpenQuoteModal }) => {
       <SeoHead
         title="Sustainable Paper Products Manufacturer in Kerala | ALFA PAPER PRODUCTS"
         description="Manufacturers of certified biodegradable, compostable and plastic-free paper products for supermarkets, food service, bakeries, and catering in Tirur, Kerala."
+        canonicalUrl="https://alfabiopaper.com/"
         schema={generateOrganizationSchema()}
       />
 
