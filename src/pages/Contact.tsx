@@ -1,8 +1,10 @@
 import React from 'react';
-import { MapPin, Phone, Mail, Clock, MessageSquare, ShieldCheck, ArrowRight } from 'lucide-react';
+import { MapPin, Phone, Mail, Clock, ArrowRight } from 'lucide-react';
 import { SeoHead } from '../components/common/SeoHead';
 import { Breadcrumbs } from '../components/common/Breadcrumbs';
+import { SocialLinks, WhatsAppIcon } from '../components/common/SocialIcons';
 import { EnquiryForm } from '../components/forms/EnquiryForm';
+import { SOCIAL_URLS } from '../data/socialLinks';
 import { generateOrganizationSchema } from '../utils/seo';
 
 export const Contact: React.FC = () => {
@@ -128,22 +130,35 @@ export const Contact: React.FC = () => {
               </div>
 
               {/* Direct WhatsApp Quick Card */}
-              <div className="p-5 rounded-2xl bg-brand-50/70 border border-brand-200 flex items-center justify-between">
+              <div className="p-5 rounded-2xl bg-brand-50/70 border border-brand-200 flex items-center justify-between gap-3">
                 <div className="flex items-center gap-3">
-                  <MessageSquare className="w-5 h-5 text-brand-600 flex-shrink-0" />
+                  <div className="w-10 h-10 rounded-xl bg-[#25D366]/15 text-[#1EBE5D] flex items-center justify-center flex-shrink-0">
+                    <WhatsAppIcon className="w-5 h-5" />
+                  </div>
                   <div>
                     <p className="text-xs font-bold text-charcoal-900">Prefer WhatsApp?</p>
                     <p className="text-[11px] text-charcoal-600">Get quick catalogue and dispatch updates</p>
                   </div>
                 </div>
                 <a
-                  href="https://wa.me/919895667040?text=Hello%20ALFA%20Team%2C%20I%20would%20like%20to%20enquire%20about%20your%20paper%20products."
+                  href={SOCIAL_URLS.whatsapp}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="px-3.5 py-1.5 rounded-lg bg-[#25D366] hover:bg-[#1EBE5D] text-white text-xs font-bold transition-colors"
+                  className="px-3.5 py-1.5 rounded-lg bg-[#25D366] hover:bg-[#1EBE5D] text-white text-xs font-bold transition-colors whitespace-nowrap"
                 >
                   Chat Now
                 </a>
+              </div>
+
+              {/* Social Media Channels */}
+              <div className="p-5 rounded-2xl bg-kraft-50/60 border border-charcoal-200/80 flex items-center justify-between gap-4">
+                <div>
+                  <p className="text-xs font-bold text-charcoal-900">Follow & Connect</p>
+                  <p className="text-[11px] text-charcoal-600 mt-0.5">
+                    Instagram, Facebook & WhatsApp
+                  </p>
+                </div>
+                <SocialLinks variant="light" size="md" />
               </div>
             </div>
 

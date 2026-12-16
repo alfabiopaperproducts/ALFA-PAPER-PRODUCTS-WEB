@@ -2,6 +2,7 @@ import React, { useState, useEffect } from 'react';
 import { Link, useLocation } from 'react-router-dom';
 import { Menu, X, ChevronDown, ArrowRight } from 'lucide-react';
 import { Button } from '../common/Button';
+import { SocialLinks } from '../common/SocialIcons';
 import { productCategories } from '../../data/products';
 import logoImg from '../../assets/logo.webp';
 
@@ -147,8 +148,10 @@ export const Header: React.FC<HeaderProps> = ({ onOpenQuoteModal }) => {
               })}
             </nav>
 
-            {/* Header Right Action: Single Line Button */}
-            <div className="hidden lg:flex items-center flex-shrink-0">
+            {/* Header Right Action: Social Icons + Single Line Button */}
+            <div className="hidden lg:flex items-center gap-3 flex-shrink-0">
+              <SocialLinks variant="light" size="sm" className="gap-1.5" />
+              <span className="h-5 w-px bg-charcoal-200/80" aria-hidden="true" />
               <Button
                 variant="primary"
                 size="sm"
@@ -236,6 +239,9 @@ export const Header: React.FC<HeaderProps> = ({ onOpenQuoteModal }) => {
               >
                 Get a Quote
               </Button>
+              <div className="flex justify-center pt-1">
+                <SocialLinks variant="light" size="md" />
+              </div>
               <div className="text-center text-xs text-charcoal-500 space-y-1">
                 <p>ALFA PAPER PRODUCTS • Tirur, Kerala</p>
                 <p>+91 494 2586155 | +91 9895667040</p>

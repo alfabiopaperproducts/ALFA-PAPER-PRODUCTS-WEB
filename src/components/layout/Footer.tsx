@@ -2,6 +2,7 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 import { MapPin, Phone, Mail, ArrowUpRight } from 'lucide-react';
 import { productCategories } from '../../data/products';
+import { SocialLinks } from '../common/SocialIcons';
 import logoImg from '../../assets/logo.webp';
 
 export const Footer: React.FC = () => {
@@ -35,6 +36,13 @@ export const Footer: React.FC = () => {
               <p className="text-xs text-charcoal-400 leading-relaxed">
                 Non-Toxic Virgin Fiber • Water-Based Barrier Technology • Zero Single-Use Plastics
               </p>
+            </div>
+
+            <div className="pt-2">
+              <div className="text-xs font-semibold uppercase tracking-wider text-brand-400 mb-3">
+                Connect With Us
+              </div>
+              <SocialLinks variant="dark" size="md" />
             </div>
           </div>
 

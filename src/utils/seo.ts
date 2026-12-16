@@ -1,3 +1,5 @@
+import { SOCIAL_URLS } from '../data/socialLinks';
+
 export const SITE_URL = 'https://alfabiopaper.com';
 export const DEFAULT_OG_IMAGE = `${SITE_URL}/Assets/logo.png`;
 
@@ -26,6 +28,7 @@ export function generateOrganizationSchema() {
     foundingDate: '1985',
     description: 'Eco-friendly and sustainable paper products manufacturer in Kerala, India. Manufacturers of biodegradable, compostable and plastic-free paper plates, cups, trays, and food packaging.',
     url: SITE_URL,
+    sameAs: [SOCIAL_URLS.instagram, SOCIAL_URLS.facebook],
     logo: DEFAULT_OG_IMAGE,
     image: DEFAULT_OG_IMAGE,
     telephone: ['+914942586155', '+919895667040'],
